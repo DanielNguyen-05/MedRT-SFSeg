@@ -63,13 +63,6 @@ a:hover { color: #0a5a62; }
 
 .link-block a { margin: 5px 3px; }
 
-.button.is-soon {
-  opacity: 0.55;
-  cursor: default;
-  pointer-events: none;
-}
-.button.is-soon small { font-size: 0.8em; margin-left: 0.25em; opacity: 0.9; }
-
 /* ---------- Teaser ---------- */
 
 .teaser { font-family: 'Google Sans', sans-serif; }

@@ -8,7 +8,7 @@
 
 **Authors:** Hai-Dang Nguyen, Nhat-Khoi Le, Huu-Thuan Huynh, Minh-Triet Tran, and Trung-Nghia Le
 
-**Links:** [Project page](https://danielnguyen-05.github.io/MedRT-SFSeg/) · [Citation](#citation)
+**Links:** [Paper](https://arxiv.org/abs/2611.00238) · [Project page](https://danielnguyen-05.github.io/MedRT-SFSeg/) · [Citation](#citation)
 
 MedRT-SFSeg is a research project built on YOLO26-S-Seg and a local Ultralytics codebase. It studies how a segmentation model trained on one endoscopic dataset can adapt to another using only the source-trained checkpoint and unlabeled target images. Mask-DHF, DURR, and Seg-MARD provide training supervision while preserving the model's native O2O inference path.
 

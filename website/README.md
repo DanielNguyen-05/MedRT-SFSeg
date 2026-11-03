@@ -15,12 +15,10 @@ python3 -m http.server 8000
 2. Copy the contents of this folder to the repository root and push.
 3. In **Settings → Pages**, deploy from the `main` branch, root folder.
 
-## Things to fill in
+## Paper
 
-Search `index.html` for `TODO`:
-
-- the **Paper** button (currently shown as "coming soon");
-- the BibTeX entry once the paper is published.
+The **Paper** button links to the [arXiv preprint](https://arxiv.org/abs/2611.00238).
+Update the BibTeX entry with full proceedings details when available.
 
 ## Credits
 
