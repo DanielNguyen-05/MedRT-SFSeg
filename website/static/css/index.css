@@ -269,3 +269,16 @@ a:hover { color: #0a5a62; }
   .legend { display: block; margin: 0.3rem 0 0; }
   .content.has-text-justified { text-align: left !important; }
 }
+
+/* ---------- Presentation video ---------- */
+
+.video-figure {
+  margin: 0 0 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0b1220;
+  font-size: 0;
+}
+.video-figure video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.video-caption { font-size: 0.9rem; color: var(--muted); }

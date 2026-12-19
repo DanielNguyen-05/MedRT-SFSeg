@@ -235,6 +235,10 @@ backups/
 !/static/images/**
 !/website/static/images/
 !/website/static/images/**
+!/static/videos/
+!/static/videos/**
+!/website/static/videos/
+!/website/static/videos/**
 
 # RASP audit / benchmark outputs
 rasp_audit*.json
